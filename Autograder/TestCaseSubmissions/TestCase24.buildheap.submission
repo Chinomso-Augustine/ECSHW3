@@ -89,6 +89,7 @@
   },
   "metadata": {
     "maxHeapSize": 30,
+    "max_size": 30,
     "numOperations": 200,
     "size": 10
   }
