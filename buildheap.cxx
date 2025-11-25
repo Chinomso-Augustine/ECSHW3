@@ -44,18 +44,20 @@ int main(int argc, char **argv)
             }
             else if(operation == "removeMin"){ //call removeMin if operation is removeMin
 
-            
             pq.removeMin(); 
             }
         }
         json result= pq.JSON(); //json variable to hold result
 
         //modifying result to match autograder
-        result["metadata"]["maxHeapSize"] = maxSize; //Formating maxSize to maxHeapSize format 
-        result["metadata"]["numOperations"] = data["metadata"]["numOperations"]; //Same thing here
+       
 
-        result["metadata"].erase("max_size");  //removes max_size format from printing.  I need this because output keeps printing in max_size not maxHeapSize
-            cout <<result.dump(2);
+
+    result["metadata"]["maxHeapSize"] = maxSize;                             // Formating maxSize to maxHeapSize format
+    result["metadata"]["numOperations"] = data["metadata"]["numOperations"]; // Same thing here
+    //result["metadata"].erase("max_size"); // removes max_size format from printing.  I need this because output keeps printing in max_size not maxHeapSize
+
+        cout <<result.dump(2);
         
     return 0; // returns success
 }
